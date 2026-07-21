@@ -8,7 +8,9 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "fresh-start": "npx npm-check-updates -u && pnpm install"
+    "clean": "rm -rf node_modules pnpm-lock.yaml",
+    "update-deps": "npx npm-check-updates -u",
+    "fresh": "pnpm run clean && pnpm run update-deps && pnpm install"
   },
   "dependencies": {
     "@mantine/core": "^9.4.2",
