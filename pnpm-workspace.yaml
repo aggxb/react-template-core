@@ -1,0 +1,7 @@
+minimumReleaseAgeExclude:
+  - '@mantine/core@9.4.2'
+  - '@mantine/hooks@9.4.2'
+  - '@mantine/notifications@9.4.2'
+  - '@mantine/store@9.4.2'
+  - react-dom@19.2.8
+  - react@19.2.8

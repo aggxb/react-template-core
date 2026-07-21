@@ -1,4 +1,4 @@
-@import "tailwindcss";
+@import 'tailwindcss';
 
 /* =========================================
    1. TOKENS GLOBAIS: TEMA CLARO (Default)
@@ -7,11 +7,11 @@
   /* Fundo da Aplicação e Elementos Visuais */
   --color-bg-app: #f9fafb;
   --color-bg-surface: #ffffff;
-  
+
   /* Textos */
   --color-text-main: #030712;
   --color-text-muted: #4b5563;
-  
+
   /* Cores Primárias */
   --color-brand-base: #2563eb;
   --color-brand-hover: #1d4ed8;
@@ -23,15 +23,15 @@
 /* =========================================
    2. TOKENS INVERSOS: TEMA ESCURO
    ========================================= */
-[data-mantine-color-scheme="dark"] {
+[data-mantine-color-scheme='dark'] {
   /* Fundo da Aplicação e Elementos Visuais */
   --color-bg-app: #030712;
   --color-bg-surface: #111827;
-  
+
   /* Textos */
   --color-text-main: #f9fafb;
   --color-text-muted: #9ca3af;
-  
+
   /* Cores Primárias */
   --color-brand-base: #3b82f6;
   --color-brand-hover: #60a5fa;
@@ -46,13 +46,13 @@
 @theme {
   --color-app: var(--color-bg-app);
   --color-surface: var(--color-bg-surface);
-  
+
   --color-content: var(--color-text-main);
   --color-content-muted: var(--color-text-muted);
-  
+
   --color-brand: var(--color-brand-base);
   --color-brand-hover: var(--color-brand-hover);
-  
+
   --color-line: var(--color-border-base);
 }
 
@@ -76,13 +76,13 @@ body {
 /* =========================================
    5. UTILITÁRIOS CUSTOMIZADOS (Tailwind v4)
    ========================================= */
-@utility container {
+.container {
   width: 100%;
   margin-inline: auto;
   max-width: 1440px;
-  
+
   /* Mobile (Padrão inicial) */
-  padding-inline: 1rem;
+  padding: 1rem;
 
   /* Tablet (A partir de 768px) */
   @variant md {
